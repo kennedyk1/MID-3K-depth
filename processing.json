@@ -1,0 +1,29 @@
+{
+  "modality": "radial_range",
+  "count": 3083,
+  "image_payload_bytes": 485505741,
+  "image_size_px": [
+    640,
+    512
+  ],
+  "dtype": "uint16",
+  "channels": 1,
+  "colormap": null,
+  "source": "https://github.com/kennedyk1/MID-3K-pcdbin/tree/main/pcdbin",
+  "algorithm": "https://kennedyk1.github.io/MID-3K-pcdbin/bilateral-filter-worker.js",
+  "settings": {
+    "window_size": 13,
+    "jump_threshold": 0.08,
+    "min_cluster_points": 2,
+    "ratio_threshold": 0.15
+  },
+  "calibration": "https://github.com/kennedyk1/MID-3K/blob/main/calibration/color_lidar/calibration.yaml",
+  "calibration_sha256": "d6bfb766af91e5b16afe545808a7bbef3ced5ddf2996c97c237bb854b10aad65",
+  "python_algorithm_sha256": "cacd66c007e1cc3c3fb1d83741aa9d60e9338077c886d9ec0d13b38e2949258f",
+  "units_per_pixel": 0.004,
+  "unit": "metre",
+  "missing_value": 0,
+  "all_pixels_filled": false,
+  "range_definition": "hypot(x,y,z) in LiDAR coordinates, used for clustering and bilateral weights",
+  "labels": "Existing RGB-derived YOLO annotations preserved byte-for-byte"
+}
